@@ -1,0 +1,6 @@
+{
+  "name": "CampusCloud",
+  "description": "Academic Bucket Storage — Simulasi Cloud Object Storage berbasis Supabase untuk pengelolaan bucket, folder, dan dokumen akademik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
